@@ -1,0 +1,2204 @@
+{
+ "format": 1,
+ "version": 2,
+ "updated": "2026-12-29",
+ "streams": [
+  {
+   "id": "pcm",
+   "name": "PCM",
+   "subjects": [
+    "english",
+    "physics",
+    "chemistry",
+    "maths"
+   ]
+  },
+  {
+   "id": "pcb",
+   "name": "PCB",
+   "subjects": [
+    "english",
+    "physics",
+    "chemistry",
+    "biology"
+   ]
+  },
+  {
+   "id": "pcmb",
+   "name": "PCMB",
+   "subjects": [
+    "english",
+    "physics",
+    "chemistry",
+    "maths",
+    "biology"
+   ]
+  },
+  {
+   "id": "commerce",
+   "name": "Commerce / Economics",
+   "subjects": [
+    "english",
+    "accountancy",
+    "business",
+    "economics"
+   ]
+  },
+  {
+   "id": "commerce-maths",
+   "name": "Commerce with Maths",
+   "subjects": [
+    "english",
+    "accountancy",
+    "business",
+    "economics",
+    "maths"
+   ]
+  },
+  {
+   "id": "humanities",
+   "name": "Humanities",
+   "subjects": [
+    "english",
+    "history",
+    "polsci",
+    "geography",
+    "economics"
+   ]
+  }
+ ],
+ "boards": [
+  {
+   "id": "cbse",
+   "name": "CBSE",
+   "classes": {
+    "11": [
+     {
+      "key": "english",
+      "name": "English",
+      "year": "2026-27",
+      "source": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/English_core_SecP2_2026-27.pdf",
+      "official": true,
+      "topics": [
+       "The Portrait of a Lady",
+       "Silk Road",
+       "We're Not Afraid to Die... if We Can Be Together",
+       "Discovering Tut: The Saga Continues",
+       "The Adventure",
+       "Father to Son",
+       "A Photograph",
+       "The Laburnum Top",
+       "The Voice of the Rain",
+       "Childhood",
+       "The Summer of the Beautiful White Horse",
+       "The Address",
+       "Mother's Day",
+       "Birth",
+       "The Tale of Melon City",
+       "Classified Advertisements",
+       "Poster",
+       "Speech",
+       "Debate"
+      ]
+     },
+     {
+      "key": "physics",
+      "name": "Physics",
+      "year": "2026-27",
+      "source": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Physics_SecP2_2026-27.pdf",
+      "official": true,
+      "topics": [
+       "Units and Measurements",
+       "Motion in a Straight Line",
+       "Motion in a Plane",
+       "Laws of Motion",
+       "Work, Energy and Power",
+       "System of Particles and Rotational Motion",
+       "Gravitation",
+       "Mechanical Properties of Solids",
+       "Mechanical Properties of Fluids",
+       "Thermal Properties of Matter",
+       "Thermodynamics",
+       "Kinetic Theory",
+       "Oscillations",
+       "Waves"
+      ]
+     },
+     {
+      "key": "chemistry",
+      "name": "Chemistry",
+      "year": "2026-27",
+      "source": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Chemistry_SecP2_2026-27.pdf",
+      "official": true,
+      "topics": [
+       "Some Basic Concepts of Chemistry",
+       "Structure of Atom",
+       "Classification of Elements and Periodicity in Properties",
+       "Chemical Bonding and Molecular Structure",
+       "Chemical Thermodynamics",
+       "Equilibrium",
+       "Redox Reactions",
+       "Organic Chemistry: Some Basic Principles and Techniques",
+       "Hydrocarbons"
+      ]
+     },
+     {
+      "key": "maths",
+      "name": "Mathematics",
+      "year": "2026-27",
+      "source": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Maths_SecP2_2026-27.pdf",
+      "official": true,
+      "topics": [
+       "Sets",
+       "Relations and Functions",
+       "Trigonometric Functions",
+       "Complex Numbers and Quadratic Equations",
+       "Linear Inequalities",
+       "Permutations and Combinations",
+       "Binomial Theorem",
+       "Sequence and Series",
+       "Straight Lines",
+       "Conic Sections",
+       "Introduction to Three-dimensional Geometry",
+       "Limits and Derivatives",
+       "Statistics",
+       "Probability"
+      ]
+     },
+     {
+      "key": "biology",
+      "name": "Biology",
+      "year": "2026-27",
+      "source": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Biology_SecP2_2026-27.pdf",
+      "official": true,
+      "topics": [
+       "The Living World",
+       "Biological Classification",
+       "Plant Kingdom",
+       "Animal Kingdom",
+       "Morphology of Flowering Plants",
+       "Anatomy of Flowering Plants",
+       "Structural Organisation in Animals",
+       "Cell: The Unit of Life",
+       "Biomolecules",
+       "Cell Cycle and Cell Division",
+       "Photosynthesis in Higher Plants",
+       "Respiration in Plants",
+       "Plant Growth and Development",
+       "Breathing and Exchange of Gases",
+       "Body Fluids and Circulation",
+       "Excretory Products and their Elimination",
+       "Locomotion and Movement",
+       "Neural Control and Coordination",
+       "Chemical Coordination and Integration"
+      ]
+     },
+     {
+      "key": "cs",
+      "name": "Computer Science",
+      "year": "2026-27",
+      "source": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Computer_Science_SecP2_2026-27.pdf",
+      "official": true,
+      "topics": [
+       "Basic Computer Organisation",
+       "Types of Software",
+       "Operating System (OS)",
+       "Boolean Logic",
+       "Number System",
+       "Encoding Schemes",
+       "Introduction to Problem-solving",
+       "Basics of Python Programming",
+       "Data Types",
+       "Operators",
+       "Expressions, Statements, Type Conversion and Input/Output",
+       "Syntax, Logical and Run-time Errors",
+       "Flow of Control",
+       "Conditional Statements",
+       "Iterative Statements",
+       "Strings",
+       "Lists",
+       "Tuples",
+       "Dictionary",
+       "Introduction to Python Modules",
+       "Digital Footprints",
+       "Digital Society and Netizen",
+       "Data Protection",
+       "Cyber Crime",
+       "Cyber Safety",
+       "Malware",
+       "E-waste Management",
+       "Information Technology Act (IT Act)",
+       "Technology and Society"
+      ]
+     },
+     {
+      "key": "accountancy",
+      "name": "Accountancy",
+      "year": "2026-27",
+      "source": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Accountancy_SecP2_2026-27.pdf",
+      "official": true,
+      "topics": [
+       "Introduction to Accounting",
+       "Basic Accounting Terms",
+       "Theory Base of Accounting",
+       "Recording of Business Transactions",
+       "Bank Reconciliation Statement",
+       "Depreciation, Provisions and Reserves",
+       "Trial Balance and Rectification of Errors",
+       "Financial Statements",
+       "Incomplete Records"
+      ]
+     },
+     {
+      "key": "business",
+      "name": "Business Studies",
+      "year": "2026-27",
+      "source": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/BusinessStudies_SecP2_2026-27.pdf",
+      "official": true,
+      "topics": [
+       "Evolution and Fundamentals of Business",
+       "Forms of Business Organisations",
+       "Public, Private and Global Enterprises",
+       "Business Services",
+       "Emerging Modes of Business",
+       "Social Responsibility of Business and Business Ethics",
+       "Sources of Business Finance",
+       "Small Business and Enterprises",
+       "Internal Trade",
+       "International Trade"
+      ]
+     },
+     {
+      "key": "economics",
+      "name": "Economics",
+      "year": "2026-27",
+      "source": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Economics_SecP2_2026-27.pdf",
+      "official": true,
+      "topics": [
+       "What is Economics?",
+       "Statistics in Economics: Meaning, Scope and Importance",
+       "Collection of Data",
+       "Organisation of Data",
+       "Presentation of Data",
+       "Measures of Central Tendency",
+       "Correlation",
+       "Index Numbers",
+       "Microeconomics: Introduction",
+       "Consumer's Equilibrium and Demand",
+       "Producer Behaviour and Supply",
+       "Perfect Competition and Price Determination"
+      ]
+     },
+     {
+      "key": "history",
+      "name": "History",
+      "year": "2026-27",
+      "source": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/History_SecP2_2026-27.pdf",
+      "official": true,
+      "topics": [
+       "Writing and City Life",
+       "An Empire Across Three Continents",
+       "Nomadic Empires",
+       "The Three Orders",
+       "Changing Cultural Traditions",
+       "Displacing Indigenous Peoples",
+       "Paths to Modernization"
+      ]
+     },
+     {
+      "key": "polsci",
+      "name": "Political Science",
+      "year": "2026-27",
+      "source": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/PoliticalScience_SecP2_2026-27.pdf",
+      "official": true,
+      "topics": [
+       "Constitution: Why and How?",
+       "Rights in the Indian Constitution",
+       "Election and Representation",
+       "Executive",
+       "Legislature",
+       "Judiciary",
+       "Federalism",
+       "Local Governments",
+       "Constitution as a Living Document",
+       "The Philosophy of the Constitution",
+       "Political Theory: An Introduction",
+       "Freedom",
+       "Equality",
+       "Social Justice",
+       "Rights",
+       "Citizenship",
+       "Nationalism",
+       "Secularism"
+      ]
+     },
+     {
+      "key": "geography",
+      "name": "Geography",
+      "year": "2026-27",
+      "source": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Geography_SecP2_2026-27.pdf",
+      "official": true,
+      "topics": [
+       "Geography as a Discipline",
+       "The Origin and Evolution of the Earth",
+       "Interior of the Earth",
+       "Distribution of Oceans and Continents",
+       "Geomorphic Processes",
+       "Landforms and their Evolution",
+       "Composition and Structure of Atmosphere",
+       "Solar Radiation, Heat Balance and Temperature",
+       "Atmospheric Circulations and Weather Systems",
+       "Water in the Atmosphere",
+       "World Climate and Climate Change",
+       "Water (Oceans)",
+       "Movements of Ocean Water",
+       "Biodiversity and Conservation",
+       "India: Location",
+       "Structure and Physiography",
+       "Drainage System",
+       "Climate",
+       "Natural Vegetation",
+       "Natural Hazards and Disasters",
+       "Introduction to Maps",
+       "Map Scale",
+       "Latitude, Longitude and Time",
+       "Map Projections",
+       "Topographical Maps",
+       "Introduction to Remote Sensing"
+      ]
+     },
+     {
+      "key": "psychology",
+      "name": "Psychology",
+      "year": "2026-27",
+      "source": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Psychology_SecP2_2026-27.pdf",
+      "official": true,
+      "topics": [
+       "Understanding Psychology",
+       "Methods of Enquiry in Psychology",
+       "Human Development",
+       "Sensory, Attentional and Perceptual Processes",
+       "Learning",
+       "Human Memory",
+       "Thinking",
+       "Motivation and Emotion"
+      ]
+     },
+     {
+      "key": "sociology",
+      "name": "Sociology",
+      "year": "2026-27",
+      "source": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Sociology_SecP2_2026-27.pdf",
+      "official": true,
+      "topics": [
+       "Sociology, Society and its Relationship with other Social Sciences",
+       "Terms, Concepts and their Use in Sociology",
+       "Understanding Social Institutions",
+       "Culture and Socialisation",
+       "Social Change and Social Order in Rural and Urban Society",
+       "Introducing Western Sociologists",
+       "Indian Sociologists"
+      ]
+     }
+    ],
+    "12": [
+     {
+      "key": "english",
+      "name": "English",
+      "year": "2026-27",
+      "source": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/English_core_SecP2_2026-27.pdf",
+      "official": true,
+      "topics": [
+       "The Last Lesson",
+       "Lost Spring",
+       "Deep Water",
+       "The Rattrap",
+       "Indigo",
+       "Poets and Pancakes",
+       "The Interview",
+       "Going Places",
+       "My Mother at Sixty-Six",
+       "Keeping Quiet",
+       "A Thing of Beauty",
+       "A Roadside Stand",
+       "Aunt Jennifer's Tigers",
+       "The Third Level",
+       "The Tiger King",
+       "Journey to the End of the Earth",
+       "The Enemy",
+       "On the Face of It",
+       "Memories of Childhood",
+       "Notice",
+       "Formal and Informal Invitation and Reply",
+       "Letters: Job Application, Letter to the Editor",
+       "Article and Report Writing"
+      ]
+     },
+     {
+      "key": "physics",
+      "name": "Physics",
+      "year": "2026-27",
+      "source": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Physics_SecP2_2026-27.pdf",
+      "official": true,
+      "topics": [
+       "Electric Charges and Fields",
+       "Electrostatic Potential and Capacitance",
+       "Current Electricity",
+       "Moving Charges and Magnetism",
+       "Magnetism and Matter",
+       "Electromagnetic Induction",
+       "Alternating Current",
+       "Electromagnetic Waves",
+       "Ray Optics and Optical Instruments",
+       "Wave Optics",
+       "Dual Nature of Radiation and Matter",
+       "Atoms",
+       "Nuclei",
+       "Semiconductor Electronics: Materials, Devices and Simple Circuits"
+      ]
+     },
+     {
+      "key": "chemistry",
+      "name": "Chemistry",
+      "year": "2026-27",
+      "source": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Chemistry_SecP2_2026-27.pdf",
+      "official": true,
+      "topics": [
+       "Solutions",
+       "Electrochemistry",
+       "Chemical Kinetics",
+       "d- and f-Block Elements",
+       "Coordination Compounds",
+       "Haloalkanes and Haloarenes",
+       "Alcohols, Phenols and Ethers",
+       "Aldehydes, Ketones and Carboxylic Acids",
+       "Amines",
+       "Biomolecules"
+      ]
+     },
+     {
+      "key": "maths",
+      "name": "Mathematics",
+      "year": "2026-27",
+      "source": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Maths_SecP2_2026-27.pdf",
+      "official": true,
+      "topics": [
+       "Relations and Functions",
+       "Inverse Trigonometric Functions",
+       "Matrices",
+       "Determinants",
+       "Continuity and Differentiability",
+       "Applications of Derivatives",
+       "Integrals",
+       "Application of the Integrals",
+       "Differential Equations",
+       "Vectors",
+       "Three-dimensional Geometry",
+       "Linear Programming",
+       "Probability"
+      ]
+     },
+     {
+      "key": "biology",
+      "name": "Biology",
+      "year": "2026-27",
+      "source": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Biology_SecP2_2026-27.pdf",
+      "official": true,
+      "topics": [
+       "Sexual Reproduction in Flowering Plants",
+       "Human Reproduction",
+       "Reproductive Health",
+       "Principles of Inheritance and Variation",
+       "Molecular Basis of Inheritance",
+       "Evolution",
+       "Human Health and Diseases",
+       "Microbes in Human Welfare",
+       "Biotechnology: Principles and Processes",
+       "Biotechnology and its Applications",
+       "Organisms and Populations",
+       "Ecosystem",
+       "Biodiversity and its Conservation"
+      ]
+     },
+     {
+      "key": "cs",
+      "name": "Computer Science",
+      "year": "2026-27",
+      "source": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Computer_Science_SecP2_2026-27.pdf",
+      "official": true,
+      "topics": [
+       "Functions",
+       "Exception Handling",
+       "Introduction to Files",
+       "Text File",
+       "Binary File",
+       "CSV File",
+       "Data Structure: Stack",
+       "Evolution of Networking",
+       "Data Communication Terminologies",
+       "Transmission Media",
+       "Network Devices",
+       "Network Topologies and Network Types",
+       "Network Protocols",
+       "Introduction to Web Services",
+       "Database Concepts",
+       "Relational Data Model",
+       "Structured Query Language",
+       "Interface of Python with an SQL Database"
+      ]
+     },
+     {
+      "key": "accountancy",
+      "name": "Accountancy",
+      "year": "2026-27",
+      "source": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Accountancy_SecP2_2026-27.pdf",
+      "official": true,
+      "topics": [
+       "Partnership: Features and Partnership Deed",
+       "Fixed and Fluctuating Capital Accounts",
+       "Profit and Loss Appropriation Account",
+       "Past Adjustments",
+       "Goodwill",
+       "Change in Profit Sharing Ratio",
+       "Admission of a Partner",
+       "Retirement and Death of a Partner",
+       "Dissolution of a Partnership Firm",
+       "Accounting for Share Capital",
+       "Accounting for Debentures",
+       "Financial Statements of a Company",
+       "Financial Statement Analysis",
+       "Tools for Financial Statement Analysis",
+       "Accounting Ratios",
+       "Cash Flow Statement",
+       "Computerised Accounting (optional, replaces Part B)"
+      ]
+     },
+     {
+      "key": "business",
+      "name": "Business Studies",
+      "year": "2026-27",
+      "source": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/BusinessStudies_SecP2_2026-27.pdf",
+      "official": true,
+      "topics": [
+       "Nature and Significance of Management",
+       "Principles of Management",
+       "Business Environment",
+       "Planning",
+       "Organising",
+       "Staffing",
+       "Directing",
+       "Controlling",
+       "Financial Management",
+       "Financial Markets",
+       "Marketing",
+       "Consumer Protection"
+      ]
+     },
+     {
+      "key": "economics",
+      "name": "Economics",
+      "year": "2026-27",
+      "source": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Economics_SecP2_2026-27.pdf",
+      "official": true,
+      "topics": [
+       "National Income and Related Aggregates",
+       "Money and Banking",
+       "Determination of Income and Employment",
+       "Government Budget and the Economy",
+       "Balance of Payments",
+       "Indian Economy on the Eve of Independence",
+       "Indian Economic System and Five Year Plans",
+       "Agriculture, Industry and Foreign Trade",
+       "Economic Reforms since 1991",
+       "Human Capital Formation",
+       "Rural Development",
+       "Employment",
+       "Sustainable Economic Development",
+       "Development Experience of India: A Comparison with Neighbours"
+      ]
+     },
+     {
+      "key": "history",
+      "name": "History",
+      "year": "2026-27",
+      "source": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/History_SecP2_2026-27.pdf",
+      "official": true,
+      "topics": [
+       "Bricks, Beads and Bones: The Harappan Civilisation",
+       "Kings, Farmers and Towns: Early States and Economies",
+       "Kinship, Caste and Class: Early Societies",
+       "Thinkers, Beliefs and Buildings: Cultural Developments",
+       "Through the Eyes of Travellers: Perceptions of Society",
+       "Bhakti-Sufi Traditions: Changes in Religious Beliefs",
+       "An Imperial Capital: Vijayanagara",
+       "Peasants, Zamindars and the State: Agrarian Society",
+       "Colonialism and the Countryside: Exploring Official Archives",
+       "Rebels and the Raj: 1857 Revolt and its Representations",
+       "Mahatma Gandhi and the National Movement",
+       "Framing the Constitution: The Beginning of a New Era"
+      ]
+     },
+     {
+      "key": "polsci",
+      "name": "Political Science",
+      "year": "2026-27",
+      "source": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/PoliticalScience_SecP2_2026-27.pdf",
+      "official": true,
+      "topics": [
+       "The End of Bipolarity",
+       "Contemporary Centres of Power",
+       "Contemporary South Asia",
+       "International Organizations",
+       "Security in the Contemporary World",
+       "Environment and Natural Resources",
+       "Globalisation",
+       "Challenges of Nation-Building",
+       "Era of One-Party Dominance",
+       "Politics of Planned Development",
+       "India's External Relations",
+       "Challenges to and Restoration of the Congress System",
+       "The Crisis of Democratic Order",
+       "Regional Aspirations",
+       "Recent Developments in Indian Politics"
+      ]
+     },
+     {
+      "key": "geography",
+      "name": "Geography",
+      "year": "2026-27",
+      "source": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Geography_SecP2_2026-27.pdf",
+      "official": true,
+      "topics": [
+       "Human Geography: Nature and Scope",
+       "The World Population: Density, Distribution and Growth",
+       "Human Development",
+       "Primary Activities",
+       "Secondary Activities",
+       "Tertiary and Quaternary Activities",
+       "Transport, Communication and Trade",
+       "International Trade",
+       "Population: Distribution, Density, Growth and Composition",
+       "Human Settlements",
+       "Land Resources and Agriculture",
+       "Water Resources",
+       "Mineral and Energy Resources",
+       "Planning and Sustainable Development in Indian Context",
+       "Transport and Communication",
+       "India: International Trade",
+       "Geographical Perspective on Selected Issues and Problems",
+       "Data: Its Source and Compilation",
+       "Data Processing",
+       "Graphical Representation of Data",
+       "Spatial Information Technology"
+      ]
+     },
+     {
+      "key": "psychology",
+      "name": "Psychology",
+      "year": "2026-27",
+      "source": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Psychology_SecP2_2026-27.pdf",
+      "official": true,
+      "topics": [
+       "Variations in Psychological Attributes",
+       "Self and Personality",
+       "Meeting Life Challenges",
+       "Psychological Disorders",
+       "Therapeutic Approaches",
+       "Attitude and Social Cognition",
+       "Social Influence and Group Processes"
+      ]
+     },
+     {
+      "key": "sociology",
+      "name": "Sociology",
+      "year": "2026-27",
+      "source": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Sociology_SecP2_2026-27.pdf",
+      "official": true,
+      "topics": [
+       "The Demographic Structure of Indian Society",
+       "Social Institutions: Continuity and Change",
+       "Patterns of Social Inequality and Exclusion",
+       "The Challenges of Cultural Diversity",
+       "Structural Change",
+       "Cultural Change",
+       "Change and Development in Rural Society",
+       "Change and Development in Industrial Society",
+       "Social Movements"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "isc",
+   "name": "ISC (CISCE)",
+   "classes": {
+    "11": [
+     {
+      "key": "english",
+      "name": "English",
+      "year": "2026-27",
+      "source": "https://cmseducation.org/wp-content/uploads/2026/03/Syllabus-for-Class-11-2026-27.pdf",
+      "official": false,
+      "topics": [
+       "Directed Writing",
+       "Feature Article",
+       "Functional Grammar",
+       "Proposal",
+       "Composition",
+       "Newspaper Report",
+       "Comprehension",
+       "Blog",
+       "Book Review",
+       "Drama: Macbeth",
+       "Short Stories: Prism",
+       "Poetry: Rhapsody"
+      ]
+     },
+     {
+      "key": "physics",
+      "name": "Physics",
+      "year": "2026-27",
+      "source": "https://cmseducation.org/wp-content/uploads/2026/03/Syllabus-for-Class-11-2026-27.pdf",
+      "official": false,
+      "topics": [
+       "Units and Measurements",
+       "Motion in a Straight Line",
+       "Motion in a Plane",
+       "Laws of Motion",
+       "Work, Power and Energy",
+       "System of Particles and Rotational Motion",
+       "Gravitation",
+       "Mechanical Properties of Solids",
+       "Mechanical Properties of Fluids",
+       "Thermal Properties of Matter",
+       "Thermodynamics",
+       "Kinetic Theory",
+       "Oscillations",
+       "Waves"
+      ]
+     },
+     {
+      "key": "chemistry",
+      "name": "Chemistry",
+      "year": "2026-27",
+      "source": "https://cmseducation.org/wp-content/uploads/2026/03/Syllabus-for-Class-11-2026-27.pdf",
+      "official": false,
+      "topics": [
+       "Some Basic Concepts of Chemistry",
+       "Structure of Atom",
+       "Classification of Elements and Periodicity in Properties",
+       "Chemical Bonding and Molecular Structure",
+       "Chemical Thermodynamics",
+       "Equilibrium",
+       "Redox Reactions",
+       "Organic Chemistry: Basic Principles and Techniques",
+       "Hydrocarbons"
+      ]
+     },
+     {
+      "key": "maths",
+      "name": "Mathematics",
+      "year": "2026-27",
+      "source": "https://cmseducation.org/wp-content/uploads/2026/03/Syllabus-for-Class-11-2026-27.pdf",
+      "official": false,
+      "topics": [
+       "Sets",
+       "Relations and Functions",
+       "Trigonometry",
+       "Complex Numbers",
+       "Quadratic Equations and Inequalities",
+       "Permutations and Combinations",
+       "Binomial Theorem",
+       "Sequence and Series",
+       "Straight Lines",
+       "Circles",
+       "Conic Section",
+       "Introduction to Three Dimensional Geometry",
+       "Statistics",
+       "Probability"
+      ]
+     },
+     {
+      "key": "biology",
+      "name": "Biology",
+      "year": "2026-27",
+      "source": "https://cmseducation.org/wp-content/uploads/2026/03/Syllabus-for-Class-11-2026-27.pdf",
+      "official": false,
+      "topics": [
+       "The Living World",
+       "Biological Classification",
+       "Plant Kingdom",
+       "Animal Kingdom",
+       "Morphology of Flowering Plants",
+       "Anatomy of Flowering Plants",
+       "Structural Organisation in Animals: Frog",
+       "Cell: The Unit of Life",
+       "Biomolecules",
+       "Cell Cycle and Cell Division",
+       "Photosynthesis in Higher Plants",
+       "Respiration in Plants",
+       "Plant Growth and Development",
+       "Breathing and Exchange of Gases",
+       "Body Fluids and Circulation",
+       "Excretory Products and Their Elimination",
+       "Locomotion and Movement",
+       "Neural Control and Coordination",
+       "Chemical Coordination and Integration"
+      ]
+     },
+     {
+      "key": "cs",
+      "name": "Computer Science",
+      "year": "2026-27",
+      "source": "https://cmseducation.org/wp-content/uploads/2026/03/Syllabus-for-Class-11-2026-27.pdf",
+      "official": false,
+      "topics": [
+       "System of Numeration",
+       "Encodings",
+       "Propositional Logic, Hardware and Arithmetic Operations",
+       "Introduction to Object Oriented Programming using Java",
+       "Objects",
+       "Primitive Values, Wrapper Classes, Types and Casting",
+       "Variables and Expressions",
+       "Statements and Scope",
+       "Methods and Constructors",
+       "Arrays and Strings",
+       "Basic Input/Output File Handling",
+       "Introduction to Python",
+       "Trends in Computing and Ethical Issues"
+      ]
+     },
+     {
+      "key": "accountancy",
+      "name": "Accounts",
+      "year": "2026-27",
+      "source": "https://cmseducation.org/wp-content/uploads/2026/03/Syllabus-for-Class-11-2026-27.pdf",
+      "official": false,
+      "topics": [
+       "Evolution of Accounting and Basic Accounting Terms",
+       "Accounting Equations",
+       "Meaning and Objectives of Accounting",
+       "Double Entry System",
+       "Generally Accepted Accounting Principles (GAAP)",
+       "Capital and Revenue",
+       "Basis of Accounting",
+       "Accounting for Goods and Services Tax (GST)",
+       "Journal",
+       "Cash Book",
+       "Special Purpose Subsidiary Books",
+       "Ledger",
+       "Trial Balance",
+       "Final Accounts without Adjustments",
+       "Final Accounts with Adjustments",
+       "Accounting Standards (IFRS)",
+       "Depreciation",
+       "Bank Reconciliation Statement",
+       "Provisions and Reserves",
+       "Bills of Exchange",
+       "Errors and their Rectification",
+       "Accounts of Not-for-Profit Organisations"
+      ]
+     },
+     {
+      "key": "business",
+      "name": "Commerce",
+      "year": "2026-27",
+      "source": "https://cmseducation.org/wp-content/uploads/2026/03/Syllabus-for-Class-11-2026-27.pdf",
+      "official": false,
+      "topics": [
+       "Business: Purpose and Classification",
+       "Forms and Types of Business Organisation",
+       "Contemporary and Evolving Modes of Business",
+       "Domestic Trade",
+       "Business Risks and Insurance"
+      ]
+     },
+     {
+      "key": "economics",
+      "name": "Economics",
+      "year": "2026-27",
+      "source": "https://cmseducation.org/wp-content/uploads/2026/03/Syllabus-for-Class-11-2026-27.pdf",
+      "official": false,
+      "topics": [
+       "Understanding Economics",
+       "Indian Economic Development: Introduction",
+       "Parameters of Development",
+       "Planning and Economic Development in India",
+       "Structural Changes after Liberalisation",
+       "Current Challenges facing the Indian Economy",
+       "Economic Growth and Development",
+       "Sustainable Development",
+       "Statistics: Definition, Scope and Limitations",
+       "Collection, Organisation and Presentation of Data",
+       "Measures of Central Value",
+       "Measures of Dispersion",
+       "Correlation",
+       "Index Numbers",
+       "Mathematical Tools used in Economics"
+      ]
+     },
+     {
+      "key": "history",
+      "name": "History",
+      "year": "2026-27",
+      "source": "https://cmseducation.org/wp-content/uploads/2026/03/Syllabus-for-Class-11-2026-27.pdf",
+      "official": false,
+      "topics": [
+       "Growth of Nationalism including Muslim League",
+       "Emergence of the Colonial Economy",
+       "Economic, Social and Cultural Impact of British Rule",
+       "Protest Movements against Colonial Rule",
+       "Gandhian Nationalism (1916-1937)",
+       "The First World War (1914-1918)",
+       "Peace Settlements after World War I",
+       "The Great Depression: USA, Germany, Japan",
+       "Rise of Nazism in Germany (1933-1939)",
+       "Rise of Fascism in Italy (1919-1939)",
+       "Rise of Communism in Russia",
+       "Rise of Militarism in Japan (1919-1937)"
+      ]
+     },
+     {
+      "key": "polsci",
+      "name": "Political Science",
+      "year": "2026-27",
+      "source": "https://cmseducation.org/wp-content/uploads/2026/03/Syllabus-for-Class-11-2026-27.pdf",
+      "official": false,
+      "topics": [
+       "Introduction to Political Science",
+       "Fundamental Concepts",
+       "The Origin of the State",
+       "Political Ideologies: Liberalism, Socialism, Communism and Fascism",
+       "Sovereignty",
+       "Law",
+       "Liberty",
+       "Equality",
+       "Justice",
+       "End of Cold War and its Impact on the World Order",
+       "Unipolar World",
+       "Regional Cooperation: ASEAN and European Union",
+       "South Asia"
+      ]
+     },
+     {
+      "key": "geography",
+      "name": "Geography",
+      "year": "2026-27",
+      "source": "https://cmseducation.org/wp-content/uploads/2026/03/Syllabus-for-Class-11-2026-27.pdf",
+      "official": false,
+      "topics": [
+       "Principles of Physical Geography: Formation of the Earth",
+       "Changing Face of the Earth: Landforms and Processes of Gradation",
+       "Atmosphere",
+       "The Realms of Water",
+       "Biosphere: Life on the Earth"
+      ]
+     },
+     {
+      "key": "psychology",
+      "name": "Psychology",
+      "year": "2026-27",
+      "source": "https://cmseducation.org/wp-content/uploads/2026/03/Syllabus-for-Class-11-2026-27.pdf",
+      "official": false,
+      "topics": [
+       "The Subject Psychology",
+       "Perception and Attention",
+       "Methods of Psychology",
+       "Learning",
+       "Emotions",
+       "Remembering and Forgetting",
+       "Thinking, Reasoning and Problem Solving",
+       "Motivation"
+      ]
+     },
+     {
+      "key": "sociology",
+      "name": "Sociology",
+      "year": "2026-27",
+      "source": "https://cmseducation.org/wp-content/uploads/2026/03/Syllabus-for-Class-11-2026-27.pdf",
+      "official": false,
+      "topics": [
+       "Origin and Development of Sociology and Anthropology",
+       "Research Methodology",
+       "Individual and Society",
+       "Socialization",
+       "Culture",
+       "Social Problems",
+       "Social Groups",
+       "Status and Role",
+       "Social Process",
+       "Indian Sociologists"
+      ]
+     }
+    ],
+    "12": [
+     {
+      "key": "english",
+      "name": "English",
+      "year": "2026-27",
+      "source": "https://cmseducation.org/wp-content/uploads/2026/03/Syllabus-for-Class-12-2026-27.pdf",
+      "official": false,
+      "topics": [
+       "Composition",
+       "Directed Writing",
+       "Proposal",
+       "Functional Grammar",
+       "Comprehension",
+       "Drama: Macbeth",
+       "Short Stories: Prism",
+       "Poetry: Rhapsody"
+      ]
+     },
+     {
+      "key": "physics",
+      "name": "Physics",
+      "year": "2026-27",
+      "source": "https://cmseducation.org/wp-content/uploads/2026/03/Syllabus-for-Class-12-2026-27.pdf",
+      "official": false,
+      "topics": [
+       "Electric Charges and Fields",
+       "Electrostatic Potential and Capacitance",
+       "Current Electricity",
+       "Moving Charges and Magnetism",
+       "Magnetism and Matter",
+       "Electromagnetic Induction",
+       "Alternating Current",
+       "Electromagnetic Waves",
+       "Ray Optics and Optical Instruments",
+       "Wave Optics",
+       "Dual Nature of Radiation and Matter",
+       "Atoms",
+       "Nuclei",
+       "Semiconductor Electronics"
+      ]
+     },
+     {
+      "key": "chemistry",
+      "name": "Chemistry",
+      "year": "2026-27",
+      "source": "https://cmseducation.org/wp-content/uploads/2026/03/Syllabus-for-Class-12-2026-27.pdf",
+      "official": false,
+      "topics": [
+       "Solutions",
+       "Electrochemistry",
+       "Chemical Kinetics",
+       "d and f Block Elements",
+       "Coordination Compounds",
+       "Haloalkanes and Haloarenes",
+       "Alcohols, Phenols and Ethers",
+       "Aldehydes, Ketones and Carboxylic Acids",
+       "Organic Compounds containing Nitrogen",
+       "Biomolecules"
+      ]
+     },
+     {
+      "key": "maths",
+      "name": "Mathematics",
+      "year": "2026-27",
+      "source": "https://cmseducation.org/wp-content/uploads/2026/03/Syllabus-for-Class-12-2026-27.pdf",
+      "official": false,
+      "topics": [
+       "Relations and Functions",
+       "Inverse Trigonometric Functions",
+       "Matrices",
+       "Determinants",
+       "Limits, Continuity and Differentiability",
+       "Applications of Derivatives",
+       "Integrals",
+       "Application of Integrals",
+       "Differential Equations",
+       "Vector Algebra",
+       "Three-Dimensional Geometry",
+       "Linear Programming",
+       "Probability"
+      ]
+     },
+     {
+      "key": "biology",
+      "name": "Biology",
+      "year": "2026-27",
+      "source": "https://cmseducation.org/wp-content/uploads/2026/03/Syllabus-for-Class-12-2026-27.pdf",
+      "official": false,
+      "topics": [
+       "Sexual Reproduction in Flowering Plants",
+       "Human Reproduction",
+       "Reproductive Health",
+       "Principles of Inheritance and Variation",
+       "Molecular Basis of Inheritance",
+       "Evolution",
+       "Human Health and Diseases",
+       "Microbes in Human Welfare",
+       "Biotechnology: Principles and Processes",
+       "Biotechnology and its Applications",
+       "Organisms and Populations",
+       "Ecosystem",
+       "Biodiversity and its Conservation"
+      ]
+     },
+     {
+      "key": "cs",
+      "name": "Computer Science",
+      "year": "2026-27",
+      "source": "https://cmseducation.org/wp-content/uploads/2026/03/Syllabus-for-Class-12-2026-27.pdf",
+      "official": false,
+      "topics": [
+       "Boolean Algebra",
+       "Computer Hardware",
+       "Implementation of Algorithms to Solve Problems",
+       "Objects and Classes (Revision)",
+       "Data Types and Variables",
+       "Statements and Scope",
+       "String Manipulations",
+       "Arrays",
+       "Methods (Functions) including passing of objects",
+       "Class as User Defined Type and Constructors",
+       "Exception Handling and File Handling",
+       "Recursion",
+       "Inheritance, Interfaces and Polymorphism",
+       "Data Structures: Memory Address Calculation",
+       "Data Structures: Stacks, Queues and Expression Notation",
+       "Data Structures: Linked Lists and Trees",
+       "Computational Complexity and Big O Notation"
+      ]
+     },
+     {
+      "key": "accountancy",
+      "name": "Accounts",
+      "year": "2026-27",
+      "source": "https://cmseducation.org/wp-content/uploads/2026/03/Syllabus-for-Class-12-2026-27.pdf",
+      "official": false,
+      "topics": [
+       "Accounting for Partnership Firms: Fundamentals",
+       "Goodwill: Concept and Valuation",
+       "Admission of a Partner",
+       "Retirement or Death of a Partner",
+       "Dissolution of Partnership Firm",
+       "Company Accounts: Issue of Shares",
+       "Company Accounts: Issue of Debentures",
+       "Company Accounts: Redemption of Debentures",
+       "Financial Statements of Companies",
+       "Financial Statement Analysis",
+       "Comparative Statements",
+       "Common Size Statements",
+       "Ratio Analysis",
+       "Cash Flow Statement"
+      ]
+     },
+     {
+      "key": "business",
+      "name": "Commerce",
+      "year": "2026-27",
+      "source": "https://cmseducation.org/wp-content/uploads/2026/03/Syllabus-for-Class-12-2026-27.pdf",
+      "official": false,
+      "topics": [
+       "Business Environment",
+       "Financing",
+       "Management",
+       "Marketing: Concept and Functions",
+       "Marketing Mix",
+       "Consumer Protection"
+      ]
+     },
+     {
+      "key": "economics",
+      "name": "Economics",
+      "year": "2026-27",
+      "source": "https://cmseducation.org/wp-content/uploads/2026/03/Syllabus-for-Class-12-2026-27.pdf",
+      "official": false,
+      "topics": [
+       "Demand, Law of Demand and Consumer Behaviour",
+       "Elasticity of Demand",
+       "Supply, Law of Supply and Elasticity of Supply",
+       "Market Mechanism",
+       "Production and Laws of Returns",
+       "Cost and Revenue Analysis",
+       "Forms of Market",
+       "Producer's Equilibrium",
+       "Price and Output Determination in Perfect Competition",
+       "Theory of Income and Employment",
+       "Money",
+       "Banking",
+       "Balance of Payments",
+       "Fiscal Policy",
+       "Government Budget",
+       "Circular Flow of Income",
+       "National Income Aggregates",
+       "Methods of Measurement of National Income"
+      ]
+     },
+     {
+      "key": "history",
+      "name": "History",
+      "year": "2026-27",
+      "source": "https://cmseducation.org/wp-content/uploads/2026/03/Syllabus-for-Class-12-2026-27.pdf",
+      "official": false,
+      "topics": [
+       "Towards Independence and Partition (1939-1947)",
+       "Establishment of Indian Democracy (1947-1966)",
+       "Development of Indian Democracy (1964-1977)",
+       "Changing Face of Indian Democracy (1977-1986)",
+       "India's Foreign Policy",
+       "Movement for Women's Rights",
+       "World War II",
+       "Decolonisation in Asia (China) and Africa (Ghana, Kenya)",
+       "Cold War (1945-1991): Origin, End and Impact",
+       "Protest Movements",
+       "Middle East: Israel-Palestine Conflict (1916-1993)"
+      ]
+     },
+     {
+      "key": "polsci",
+      "name": "Political Science",
+      "year": "2026-27",
+      "source": "https://cmseducation.org/wp-content/uploads/2026/03/Syllabus-for-Class-12-2026-27.pdf",
+      "official": false,
+      "topics": [
+       "Forms of Government: Totalitarian, Authoritarian, Liberal Democratic",
+       "Forms of Government: Unitary and Federal States",
+       "Forms of Government: Parliamentary and Presidential",
+       "Constitution",
+       "Franchise and Representation",
+       "Organs of Government: Legislature",
+       "Organs of Government: Executive",
+       "Organs of Government: Judiciary",
+       "Constitution of India: The Preamble",
+       "Fundamental Rights",
+       "Directive Principles of State Policy",
+       "Local Self Government",
+       "Democracy"
+      ]
+     },
+     {
+      "key": "geography",
+      "name": "Geography",
+      "year": "2026-27",
+      "source": "https://cmseducation.org/wp-content/uploads/2026/03/Syllabus-for-Class-12-2026-27.pdf",
+      "official": false,
+      "topics": [
+       "Locational Setting of India",
+       "Structure of India",
+       "Climate of India",
+       "Natural Vegetation",
+       "Population of India",
+       "National and State Level Population Patterns",
+       "Pattern of Population Growth",
+       "Migration Trends",
+       "Demographic Attributes",
+       "Rural Settlements",
+       "Urban Settlements",
+       "Need for Environmental Management",
+       "Land Resources",
+       "Water Resources and Types of Irrigation",
+       "Agriculture",
+       "Fishing in India",
+       "Sources of Energy",
+       "Transport and Communication",
+       "Agro-based Industries",
+       "Mineral-based Industries",
+       "Regional Economic Development: Case Studies"
+      ]
+     },
+     {
+      "key": "psychology",
+      "name": "Psychology",
+      "year": "2026-27",
+      "source": "https://cmseducation.org/wp-content/uploads/2026/03/Syllabus-for-Class-12-2026-27.pdf",
+      "official": false,
+      "topics": [
+       "Attitudes",
+       "Stress and Stress Management",
+       "Personality",
+       "Lifespan Development",
+       "Intelligence and Ability",
+       "Social Thought and Behaviour",
+       "Psychological Disorders and Psychotherapies",
+       "Psychology, Environment and Social Concerns"
+      ]
+     },
+     {
+      "key": "sociology",
+      "name": "Sociology",
+      "year": "2026-27",
+      "source": "https://cmseducation.org/wp-content/uploads/2026/03/Syllabus-for-Class-12-2026-27.pdf",
+      "official": false,
+      "topics": [
+       "Social Institutions",
+       "Religion and Society",
+       "Political Organisation",
+       "Economic Organisation",
+       "Economies of Indian Tribes",
+       "Agrarian Economy",
+       "Traditional Markets",
+       "Tribal India: Past, Present and Future",
+       "Social Stratification",
+       "Social Change and Development"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "maharashtra",
+   "name": "Maharashtra State Board",
+   "classes": {
+    "11": [
+     {
+      "key": "english",
+      "name": "English",
+      "year": "2026-27",
+      "source": "https://www.pw.live/msbshse/exams/maharashtra-state-board-class-11-science-syllabus",
+      "official": false,
+      "topics": [
+       "Cherry Tree / The Sower",
+       "Being Neighbourly",
+       "On to the Summit: We Reach the Top",
+       "There Is Another Sky / Upon Westminster Bridge",
+       "The Call of the Soil",
+       "Nose vs Eyes / The Planners",
+       "Pillars of Democracy",
+       "The Rising of the Moon",
+       "Mrs. Adis",
+       "A Midsummer Night's Dream",
+       "An Enemy of the People",
+       "Tiger Hills",
+       "Drafting Virtual Messages",
+       "Statement of Purpose",
+       "Group Discussion",
+       "Email",
+       "Report Writing",
+       "Interview",
+       "Expansion of Ideas",
+       "Speech",
+       "Compering",
+       "Review",
+       "Blog",
+       "Appeal",
+       "History of English Drama",
+       "Parts of Speech",
+       "Articles",
+       "Suffixes and Prefixes",
+       "Modal Auxiliaries",
+       "Nouns",
+       "Pronouns",
+       "Prepositions",
+       "Adjectives",
+       "Determiners",
+       "Conjunctions",
+       "Punctuation",
+       "Tenses",
+       "Active and Passive Voice",
+       "Reported Speech",
+       "Degrees of Comparison",
+       "Gerunds, Participles and Infinitives"
+      ]
+     },
+     {
+      "key": "physics",
+      "name": "Physics",
+      "year": "2026-27",
+      "source": "https://www.pw.live/msbshse/exams/maharashtra-state-board-class-11-science-syllabus",
+      "official": false,
+      "topics": [
+       "Units and Measurements",
+       "Mathematical Methods",
+       "Motion in a Plane",
+       "Laws of Motion",
+       "Gravitation",
+       "Mechanical Properties of Solids",
+       "Thermal Properties of Matter",
+       "Sound",
+       "Optics",
+       "Electrostatics",
+       "Electric Current Through Conductors",
+       "Magnetism",
+       "Electromagnetic Waves and Communication System",
+       "Semiconductors"
+      ]
+     },
+     {
+      "key": "chemistry",
+      "name": "Chemistry",
+      "year": "2026-27",
+      "source": "https://www.pw.live/msbshse/exams/maharashtra-state-board-class-11-science-syllabus",
+      "official": false,
+      "topics": [
+       "Some Basic Concepts of Chemistry",
+       "Introduction to Analytical Chemistry",
+       "Some Analytical Techniques",
+       "Structure of Atom",
+       "Chemical Bonding",
+       "Redox Reaction",
+       "Modern Periodic Table",
+       "Group 1 & 2",
+       "Group 13, 14 & 15",
+       "States of Matter",
+       "Adsorption and Colloids",
+       "Chemical Equilibrium",
+       "Nuclear Chemistry",
+       "Basic Principles of Organic Chemistry",
+       "Hydrocarbons",
+       "Chemistry in Everyday Life"
+      ]
+     },
+     {
+      "key": "maths",
+      "name": "Mathematics and Statistics",
+      "year": "2026-27",
+      "source": "https://www.pw.live/msbshse/exams/maharashtra-state-board-class-11-science-syllabus",
+      "official": false,
+      "topics": [
+       "Angle and Its Measurement",
+       "Trigonometry - I",
+       "Trigonometry - II",
+       "Sets and Relations",
+       "Determinants and Matrices",
+       "Complex Numbers",
+       "Sequences and Series",
+       "Permutations and Combination",
+       "Methods of Induction and Binomial Theorem",
+       "Straight Line",
+       "Circle",
+       "Conic Sections",
+       "Functions",
+       "Limits",
+       "Continuity",
+       "Measures of Dispersion",
+       "Probability",
+       "Differentiation"
+      ],
+      "not_streams": [
+       "commerce-maths"
+      ]
+     },
+     {
+      "key": "biology",
+      "name": "Biology",
+      "year": "2026-27",
+      "source": "https://books.ebalbharati.in/pdfs/1103030421.pdf",
+      "official": true,
+      "topics": [
+       "Living World",
+       "Systematics of Living Organisms",
+       "Kingdom Plantae",
+       "Kingdom Animalia",
+       "Cell Structure and Organization",
+       "Biomolecules",
+       "Cell Division",
+       "Plant Tissues and Anatomy",
+       "Morphology of Flowering Plants",
+       "Animal Tissue",
+       "Study of Animal Type: Cockroach",
+       "Photosynthesis",
+       "Respiration and Energy Transfer",
+       "Human Nutrition",
+       "Excretion and Osmoregulation",
+       "Skeleton and Movement"
+      ]
+     },
+     {
+      "key": "cs",
+      "name": "Information Technology",
+      "topics": []
+     },
+     {
+      "key": "accountancy",
+      "name": "Book Keeping and Accountancy",
+      "year": "2026-27",
+      "source": "https://books.ebalbharati.in/pdfs/1103020425.pdf",
+      "official": true,
+      "topics": [
+       "Introduction to Book-keeping and Accountancy",
+       "Meaning and Fundamentals of Double Entry Book-keeping",
+       "Journal",
+       "Ledger",
+       "Subsidiary Books",
+       "Bank Reconciliation Statement",
+       "Depreciation",
+       "Rectification of Errors",
+       "Final Accounts of a Proprietary Concern",
+       "Single Entry System"
+      ]
+     },
+     {
+      "key": "business",
+      "name": "Organisation of Commerce and Management",
+      "year": "2026-27",
+      "source": "https://ebooks.ebalbharati.in/pdfs/1103020416.pdf",
+      "official": true,
+      "topics": [
+       "Introduction of Commerce and Business",
+       "Trade",
+       "Small Scale Industry and Business",
+       "Forms of Business Organisation - I",
+       "Forms of Business Organisation - II",
+       "Institutes Supporting Business",
+       "Business Environment",
+       "Introduction to Management"
+      ]
+     },
+     {
+      "key": "economics",
+      "name": "Economics",
+      "year": "2026-27",
+      "source": "https://books.ebalbharati.in/pdfs/1103020029.pdf",
+      "official": true,
+      "topics": [
+       "Basic Concepts in Economics",
+       "Money",
+       "Partition Values",
+       "The Economy of Maharashtra",
+       "Rural Development in India",
+       "Population in India",
+       "Unemployment in India",
+       "Poverty in India",
+       "Economic Policy of India Since 1991",
+       "Economic Planning in India"
+      ]
+     },
+     {
+      "key": "history",
+      "name": "History",
+      "topics": []
+     },
+     {
+      "key": "polsci",
+      "name": "Political Science",
+      "topics": []
+     },
+     {
+      "key": "geography",
+      "name": "Geography",
+      "topics": []
+     },
+     {
+      "key": "psychology",
+      "name": "Psychology",
+      "topics": []
+     },
+     {
+      "key": "sociology",
+      "name": "Sociology",
+      "topics": []
+     }
+    ],
+    "12": [
+     {
+      "key": "english",
+      "name": "English",
+      "topics": []
+     },
+     {
+      "key": "physics",
+      "name": "Physics",
+      "year": "2026-27",
+      "source": "https://www.pw.live/state-prep/exams/maharashtra-hsc-syllabus",
+      "official": false,
+      "topics": [
+       "Rotational Dynamics",
+       "Mechanical Properties of Fluids",
+       "Kinetic Theory of Gases and Radiation",
+       "Thermodynamics",
+       "Oscillations",
+       "Superposition of Waves",
+       "Wave Optics",
+       "Electrostatics",
+       "Current Electricity",
+       "Magnetic Fields Due to Electric Current",
+       "Magnetic Material",
+       "Electromagnetic Induction",
+       "AC Circuits",
+       "Dual Nature of Radiation and Matter",
+       "Atoms and Nuclei",
+       "Semiconductor Devices"
+      ]
+     },
+     {
+      "key": "chemistry",
+      "name": "Chemistry",
+      "year": "2026-27",
+      "source": "https://www.pw.live/state-prep/exams/maharashtra-hsc-syllabus",
+      "official": false,
+      "topics": [
+       "Solid State",
+       "Solutions and Colligative Properties",
+       "Ionic Equilibrium",
+       "Chemical Thermodynamics",
+       "Electrochemistry",
+       "Chemical Kinetics",
+       "Halogen Derivatives",
+       "Alcohols, Phenols and Ethers",
+       "Aldehydes, Ketones and Carboxylic Acids",
+       "Organic Compounds Containing Nitrogen",
+       "Biomolecules",
+       "Polymers",
+       "Green Chemistry and Nanochemistry",
+       "p-Block Elements",
+       "d- and f-Block Elements",
+       "Coordination Compounds"
+      ]
+     },
+     {
+      "key": "maths",
+      "name": "Mathematics and Statistics",
+      "year": "2026-27",
+      "source": "https://www.pw.live/state-prep/exams/maharashtra-hsc-syllabus",
+      "official": false,
+      "topics": [
+       "Mathematical Logic",
+       "Matrices",
+       "Pair of Straight Lines",
+       "Trigonometric Functions",
+       "Vectors",
+       "Line and Plane",
+       "Differentiation",
+       "Application of Derivatives",
+       "Indefinite Integration",
+       "Definite Integration",
+       "Application of Definite Integration",
+       "Differential Equations",
+       "Probability Distribution",
+       "Binomial Distribution",
+       "Linear Programming Problems"
+      ],
+      "not_streams": [
+       "commerce-maths"
+      ]
+     },
+     {
+      "key": "biology",
+      "name": "Biology",
+      "year": "2026-27",
+      "source": "https://books.ebalbharati.in/pdfs/1203030421.pdf",
+      "official": true,
+      "topics": [
+       "Reproduction in Lower and Higher Plants",
+       "Reproduction in Lower and Higher Animals",
+       "Inheritance and Variation",
+       "Molecular Basis of Inheritance",
+       "Origin and Evolution of Life",
+       "Plant Water Relation",
+       "Plant Growth and Mineral Nutrition",
+       "Respiration and Circulation",
+       "Control and Co-ordination",
+       "Human Health and Diseases",
+       "Enhancement of Food Production",
+       "Biotechnology",
+       "Organisms and Populations",
+       "Ecosystems and Energy Flow",
+       "Biodiversity, Conservation and Environmental Issues"
+      ]
+     },
+     {
+      "key": "cs",
+      "name": "Information Technology",
+      "topics": []
+     },
+     {
+      "key": "accountancy",
+      "name": "Book Keeping and Accountancy",
+      "year": "2026-27",
+      "source": "https://ebooks.ebalbharati.in/pdfs/1203020425.pdf",
+      "official": true,
+      "topics": [
+       "Introduction to Partnership and Partnership Final Accounts",
+       "Accounts of 'Not for Profit' Concerns",
+       "Reconstitution of Partnership (Admission of Partner)",
+       "Reconstitution of Partnership (Retirement of Partner)",
+       "Reconstitution of Partnership (Death of Partner)",
+       "Dissolution of Partnership Firm",
+       "Bills of Exchange",
+       "Company Accounts - Issue of Shares",
+       "Analysis of Financial Statements",
+       "Computer in Accounting"
+      ]
+     },
+     {
+      "key": "business",
+      "name": "Organisation of Commerce and Management",
+      "topics": []
+     },
+     {
+      "key": "economics",
+      "name": "Economics",
+      "year": "2026-27",
+      "source": "https://books.ebalbharati.in/pdfs/1203020029.pdf",
+      "official": true,
+      "topics": [
+       "Introduction to Micro and Macro Economics",
+       "Utility Analysis",
+       "Demand Analysis",
+       "Elasticity of Demand",
+       "Supply Analysis",
+       "Forms of Market",
+       "Index Numbers",
+       "National Income",
+       "Public Finance in India",
+       "Money Market and Capital Market in India",
+       "Foreign Trade of India"
+      ]
+     },
+     {
+      "key": "history",
+      "name": "History",
+      "year": "2026-27",
+      "source": "https://books.ebalbharati.in/pdfs/1203020009.pdf",
+      "official": true,
+      "topics": [
+       "Renaissance in Europe and Development of Science",
+       "European Colonialism",
+       "India and European Colonialism",
+       "Colonialism and the Marathas",
+       "India: Social and Religious Reforms",
+       "Indian Struggle against Colonialism",
+       "Decolonisation to Political Integration of India",
+       "World Wars and India",
+       "World: Decolonisation",
+       "Cold War",
+       "India Transformed - Part I",
+       "India Transformed - Part II"
+      ]
+     },
+     {
+      "key": "polsci",
+      "name": "Political Science",
+      "topics": []
+     },
+     {
+      "key": "geography",
+      "name": "Geography",
+      "topics": []
+     },
+     {
+      "key": "psychology",
+      "name": "Psychology",
+      "topics": []
+     },
+     {
+      "key": "sociology",
+      "name": "Sociology",
+      "topics": []
+     }
+    ]
+   }
+  }
+ ],
+ "exams": [
+  {
+   "id": "jee-main",
+   "name": "JEE Main",
+   "short": "JEE Main",
+   "year": "2027",
+   "source": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/10/20261024683680768.pdf",
+   "official": true,
+   "subjects": [
+    {
+     "name": "Physics",
+     "topics": [
+      "Units and Measurements",
+      "Kinematics",
+      "Laws of Motion",
+      "Work, Energy and Power",
+      "Rotational Motion",
+      "Gravitation",
+      "Properties of Solids and Liquids",
+      "Thermodynamics",
+      "Kinetic Theory of Gases",
+      "Oscillations and Waves",
+      "Electrostatics",
+      "Current Electricity",
+      "Magnetic Effects of Current and Magnetism",
+      "Electromagnetic Induction and Alternating Currents",
+      "Electromagnetic Waves",
+      "Optics",
+      "Dual Nature of Matter and Radiation",
+      "Atoms and Nuclei",
+      "Electronic Devices",
+      "Experimental Skills"
+     ]
+    },
+    {
+     "name": "Chemistry",
+     "topics": [
+      "Some Basic Concepts in Chemistry",
+      "Atomic Structure",
+      "Chemical Bonding and Molecular Structure",
+      "Chemical Thermodynamics",
+      "Solutions",
+      "Equilibrium",
+      "Redox Reactions and Electrochemistry",
+      "Chemical Kinetics",
+      "Classification of Elements and Periodicity in Properties",
+      "p-Block Elements",
+      "d- and f-Block Elements",
+      "Coordination Compounds",
+      "Purification and Characterisation of Organic Compounds",
+      "Some Basic Principles of Organic Chemistry",
+      "Hydrocarbons",
+      "Organic Compounds Containing Halogens",
+      "Organic Compounds Containing Oxygen",
+      "Organic Compounds Containing Nitrogen",
+      "Biomolecules",
+      "Principles Related to Practical Chemistry"
+     ]
+    },
+    {
+     "name": "Mathematics",
+     "topics": [
+      "Sets, Relations and Functions",
+      "Complex Numbers and Quadratic Equations",
+      "Matrices and Determinants",
+      "Permutations and Combinations",
+      "Binomial Theorem and its Simple Applications",
+      "Sequence and Series",
+      "Limit, Continuity and Differentiability",
+      "Integral Calculus",
+      "Differential Equations",
+      "Co-ordinate Geometry",
+      "Three Dimensional Geometry",
+      "Vector Algebra",
+      "Statistics and Probability",
+      "Trigonometry"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jee-advanced",
+   "name": "JEE Advanced",
+   "short": "JEE Advanced",
+   "year": "2026",
+   "source": "https://jeeadv.ac.in/documents/jee-advanced-2026-syllabus.pdf",
+   "official": true,
+   "subjects": [
+    {
+     "name": "Physics",
+     "topics": [
+      "Units, Dimensions and Error Analysis",
+      "Experimental Physics",
+      "Kinematics",
+      "Newton's Laws of Motion and Friction",
+      "Work, Energy and Power",
+      "Momentum, Centre of Mass and Collisions",
+      "Rotational Motion",
+      "Oscillations",
+      "Elasticity",
+      "Gravitation",
+      "Fluid Mechanics",
+      "Waves and Sound",
+      "Thermal Expansion, Calorimetry and Heat Transfer",
+      "Ideal Gases and Thermodynamics",
+      "Blackbody Radiation",
+      "Electrostatics",
+      "Capacitance",
+      "Current Electricity",
+      "Magnetic Effects of Current",
+      "Electromagnetic Induction and AC Circuits",
+      "Electromagnetic Waves",
+      "Ray Optics",
+      "Wave Optics",
+      "Nuclear Physics and Radioactivity",
+      "Photoelectric Effect, Atoms and X-rays",
+      "Matter Waves"
+     ]
+    },
+    {
+     "name": "Chemistry",
+     "topics": [
+      "General Topics",
+      "States of Matter: Gases and Liquids",
+      "Atomic Structure",
+      "Chemical Bonding and Molecular Structure",
+      "Chemical Thermodynamics",
+      "Chemical and Ionic Equilibrium",
+      "Electrochemistry",
+      "Chemical Kinetics",
+      "Solid State",
+      "Solutions",
+      "Surface Chemistry",
+      "Classification of Elements and Periodicity in Properties",
+      "Hydrogen",
+      "s-Block Elements",
+      "p-Block Elements: Group 13",
+      "p-Block Elements: Group 14",
+      "p-Block Elements: Group 15",
+      "p-Block Elements: Group 16",
+      "p-Block Elements: Group 17",
+      "p-Block Elements: Group 18",
+      "d-Block Elements",
+      "f-Block Elements",
+      "Coordination Compounds",
+      "Isolation of Metals",
+      "Principles of Qualitative Analysis",
+      "Environmental Chemistry",
+      "Basic Principles of Organic Chemistry",
+      "Alkanes",
+      "Alkenes and Alkynes",
+      "Benzene",
+      "Phenols",
+      "Alkyl Halides",
+      "Alcohols",
+      "Ethers",
+      "Aldehydes and Ketones",
+      "Carboxylic Acids",
+      "Amines",
+      "Haloarenes",
+      "Biomolecules",
+      "Polymers",
+      "Chemistry in Everyday Life",
+      "Practical Organic Chemistry"
+     ]
+    },
+    {
+     "name": "Mathematics",
+     "topics": [
+      "Sets, Relations and Functions",
+      "Complex Numbers",
+      "Quadratic Equations",
+      "Sequences and Series",
+      "Logarithms",
+      "Permutations and Combinations",
+      "Binomial Theorem",
+      "Matrices",
+      "Probability and Statistics",
+      "Trigonometry",
+      "Straight Lines",
+      "Circles",
+      "Conic Sections",
+      "Three Dimensional Geometry",
+      "Limits and Continuity",
+      "Differentiation",
+      "Applications of Derivatives",
+      "Integration and Definite Integrals",
+      "Area Under Curves",
+      "Differential Equations",
+      "Vectors"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "neet-ug",
+   "name": "NEET UG",
+   "short": "NEET",
+   "year": "2026",
+   "source": "https://nta.ac.in/Download/Notice/Notice_20260108180635.pdf",
+   "official": true,
+   "subjects": [
+    {
+     "name": "Physics",
+     "topics": [
+      "Physics and Measurement",
+      "Kinematics",
+      "Laws of Motion",
+      "Work, Energy and Power",
+      "Rotational Motion",
+      "Gravitation",
+      "Properties of Solids and Liquids",
+      "Thermodynamics",
+      "Kinetic Theory of Gases",
+      "Oscillations and Waves",
+      "Electrostatics",
+      "Current Electricity",
+      "Magnetic Effects of Current and Magnetism",
+      "Electromagnetic Induction and Alternating Currents",
+      "Electromagnetic Waves",
+      "Optics",
+      "Dual Nature of Matter and Radiation",
+      "Atoms and Nuclei",
+      "Electronic Devices",
+      "Experimental Skills"
+     ]
+    },
+    {
+     "name": "Chemistry",
+     "topics": [
+      "Some Basic Concepts in Chemistry",
+      "Atomic Structure",
+      "Chemical Bonding and Molecular Structure",
+      "Chemical Thermodynamics",
+      "Solutions",
+      "Equilibrium",
+      "Redox Reactions and Electrochemistry",
+      "Chemical Kinetics",
+      "Classification of Elements and Periodicity in Properties",
+      "p-Block Elements",
+      "d- and f-Block Elements",
+      "Co-ordination Compounds",
+      "Purification and Characterisation of Organic Compounds",
+      "Some Basic Principles of Organic Chemistry",
+      "Hydrocarbons",
+      "Organic Compounds Containing Halogens",
+      "Organic Compounds Containing Oxygen",
+      "Organic Compounds Containing Nitrogen",
+      "Biomolecules",
+      "Principles Related to Practical Chemistry"
+     ]
+    },
+    {
+     "name": "Biology",
+     "topics": [
+      "Diversity in Living World",
+      "Structural Organisation in Animals and Plants",
+      "Cell Structure and Function",
+      "Chemical Constituents of Living Cells",
+      "Cell Division",
+      "Photosynthesis",
+      "Respiration",
+      "Plant Growth and Development",
+      "Breathing and Respiration",
+      "Body Fluids and Circulation",
+      "Excretory Products and their Elimination",
+      "Locomotion and Movement",
+      "Neural Control and Coordination",
+      "Chemical Coordination and Regulation",
+      "Sexual Reproduction in Flowering Plants",
+      "Human Reproduction",
+      "Reproductive Health",
+      "Heredity and Variation",
+      "Molecular Basis of Inheritance",
+      "Evolution",
+      "Health and Disease",
+      "Microbes in Human Welfare",
+      "Principles and Processes of Biotechnology",
+      "Biotechnology Applications in Health and Agriculture",
+      "Organisms and Environment",
+      "Ecosystem",
+      "Biodiversity and its Conservation"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "upsc-cse",
+   "name": "UPSC Civil Services",
+   "short": "UPSC",
+   "year": "2026",
+   "source": "https://www.upsc.gov.in/uploads/2026/05/Civil-Services-Preliminary-Examination-2026-Notice-E.pdf",
+   "official": true,
+   "subjects": [
+    {
+     "name": "Prelims GS",
+     "topics": [
+      "Current events of national and international importance",
+      "History of India and the Indian National Movement",
+      "Indian and World Geography",
+      "Indian Polity and Governance",
+      "Economic and Social Development",
+      "Environmental ecology, biodiversity and climate change",
+      "General Science"
+     ]
+    },
+    {
+     "name": "Prelims CSAT",
+     "topics": [
+      "Comprehension",
+      "Interpersonal and communication skills",
+      "Logical reasoning and analytical ability",
+      "Decision making and problem solving",
+      "General mental ability",
+      "Basic numeracy and data interpretation (Class X level)"
+     ]
+    },
+    {
+     "name": "Mains GS 1",
+     "topics": [
+      "Indian culture: art forms, literature and architecture",
+      "Modern Indian history from the mid-18th century",
+      "Freedom struggle: stages and contributors",
+      "Post-independence consolidation and reorganisation",
+      "World history from the 18th century onwards",
+      "Salient features of Indian society and diversity",
+      "Role of women, population, poverty and urbanisation",
+      "Effects of globalisation on Indian society",
+      "Social empowerment, communalism, regionalism and secularism",
+      "Salient features of world physical geography",
+      "Distribution of key natural resources",
+      "Location of primary, secondary and tertiary sector industries",
+      "Geophysical phenomena and changes in geographical features"
+     ]
+    },
+    {
+     "name": "Mains GS 2",
+     "topics": [
+      "Indian Constitution: history, features and basic structure",
+      "Functions of Union and States; federal challenges",
+      "Separation of powers and dispute redressal",
+      "Comparison with other countries' constitutions",
+      "Parliament and State legislatures",
+      "Executive and Judiciary: structure and functioning",
+      "Ministries and Departments of the Government",
+      "Pressure groups and formal/informal associations",
+      "Representation of the People's Act",
+      "Appointments to constitutional posts and their powers",
+      "Statutory, regulatory and quasi-judicial bodies",
+      "Government policies and interventions for development",
+      "Role of NGOs, SHGs, donors and other stakeholders",
+      "Welfare schemes for vulnerable sections",
+      "Health, education and human resources",
+      "Poverty and hunger",
+      "Governance, transparency, accountability and e-governance",
+      "Role of civil services in a democracy",
+      "India and its neighbourhood",
+      "Bilateral, regional and global groupings",
+      "Effects of other countries' policies on India",
+      "Indian diaspora",
+      "International institutions, agencies and forums"
+     ]
+    },
+    {
+     "name": "Mains GS 3",
+     "topics": [
+      "Indian economy, planning, resources and employment",
+      "Inclusive growth",
+      "Government budgeting",
+      "Crops, cropping patterns, irrigation and marketing",
+      "E-technology in the aid of farmers",
+      "Farm subsidies, minimum support prices, PDS and food security",
+      "Technology missions",
+      "Economics of animal-rearing",
+      "Food processing industries",
+      "Land reforms",
+      "Liberalisation and industrial policy",
+      "Infrastructure: energy, ports, roads, airports and railways",
+      "Investment models",
+      "Science and technology: developments and applications",
+      "Indian achievements in science and technology",
+      "Indigenisation and development of new technology",
+      "IT, space, robotics, nanotech, biotech and intellectual property",
+      "Conservation, pollution and environmental impact assessment",
+      "Disaster management",
+      "Links between development and extremism",
+      "External actors and internal security",
+      "Communication networks, media, cyber security, money laundering",
+      "Border security and organised crime",
+      "Security forces and agencies and their mandates"
+     ]
+    },
+    {
+     "name": "Mains GS 4",
+     "topics": [
+      "Ethics and human interface; human values",
+      "Attitude: structure, function and influence",
+      "Aptitude and foundational values for civil service",
+      "Emotional intelligence and its application",
+      "Contributions of Indian and world moral thinkers",
+      "Civil service values and ethics in public administration",
+      "Ethical concerns and dilemmas in government and private institutions",
+      "Laws, rules, regulations and conscience as ethical guidance",
+      "Accountability and ethical governance",
+      "Strengthening ethical and moral values in governance",
+      "Ethical issues in international relations and funding",
+      "Corporate governance",
+      "Probity in governance and the concept of public service",
+      "Information sharing, transparency and Right to Information",
+      "Codes of ethics, codes of conduct and Citizen's Charters",
+      "Work culture and quality of service delivery",
+      "Utilisation of public funds and challenges of corruption",
+      "Case studies"
+     ]
+    }
+   ]
+  }
+ ]
+}

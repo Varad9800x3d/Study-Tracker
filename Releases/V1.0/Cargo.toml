@@ -1,0 +1,56 @@
+[package]
+name = "study-tracker"
+version = "1.7.0"
+edition = "2024"
+rust-version = "1.92"
+description = "Track exams, topics, study sessions and a daily study target"
+
+[[bin]]
+name = "StudyTracker"
+path = "src/main.rs"
+
+[dependencies]
+egui = { version = "0.34", default-features = false, features = ["default_fonts"] }
+egui_extras = { version = "0.34", default-features = false, features = ["datepicker"] }
+egui_software_backend = { version = "0.0.3", default-features = false, features = ["std"] }
+egui-winit = { version = "0.34", default-features = false, features = ["clipboard"] }
+winit = { version = "0.30", default-features = false, features = ["rwh_06"] }
+softbuffer = { version = "0.4", default-features = false }
+bytemuck = "1"
+jiff = { version = "0.2.23", default-features = false, features = ["std", "tz-system", "tzdb-bundle-platform", "tzdb-zoneinfo", "serde"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+ureq = "3"
+
+# The tray icon and file picker. The same version winit uses.
+[target.'cfg(windows)'.dependencies.windows-sys]
+version = "0.52"
+features = [
+    "Win32_Foundation",
+    "Win32_Graphics_Gdi",
+    "Win32_Security",
+    "Win32_System_Com",
+    "Win32_System_LibraryLoader",
+    "Win32_System_Threading",
+    "Win32_UI_Controls_Dialogs",
+    "Win32_UI_Shell",
+    "Win32_UI_WindowsAndMessaging",
+]
+
+[build-dependencies]
+embed-resource = "3"
+
+# Only used to run the app on Linux while developing.
+[target.'cfg(target_os = "linux")'.dependencies]
+winit = { version = "0.30", default-features = false, features = ["rwh_06", "x11"] }
+softbuffer = { version = "0.4", default-features = false, features = ["x11"] }
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true
+
+[profile.dev.package."*"]
+opt-level = 3
